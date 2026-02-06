@@ -2,8 +2,6 @@
 
 Mautic plugin that adds an admin settings page with one checkbox and two text fields. Data is stored in the `tabdeal_settings` table.
 
-**Requirements:** Mautic 6 or 7, PHP 8.2+, MySQL 8.4+ or MariaDB 10.11+
-
 ---
 
 ## Installation
