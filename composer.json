@@ -1,0 +1,12 @@
+{
+    "name": "mautic/plugin-tabdeal",
+    "description": "Tabdeal plugin for Mautic - admin settings with form.",
+    "type": "mautic-plugin",
+    "extra": {
+        "install-directory-name": "MauticTabdealBundle"
+    },
+    "minimum-stability": "dev",
+    "require": {
+        "mautic/core-lib": "^6.0 || ^7.0"
+    }
+}
